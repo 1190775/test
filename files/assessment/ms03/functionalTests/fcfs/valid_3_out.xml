@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding="UTF-8"?>
+<schedule
+        xsi:noNamespaceSchemaLocation="../../schedule.xsd" totalPreference="4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <viva student="Student 002" title="Title 2" start="2024-06-01T07:30:00" end="2024-06-01T08:30:00" preference="2">
+        <president name="Teacher 002"/>
+        <advisor name="Teacher 003"/>
+    </viva>
+    <viva student="Student 001" title="Title 1" start="2024-06-01T08:30:00" end="2024-06-01T09:30:00" preference="2">
+        <president name="Teacher 001"/>
+        <advisor name="Teacher 003"/>
+    </viva>
+</schedule>
+
